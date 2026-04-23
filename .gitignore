@@ -1,0 +1,19 @@
+# Compiled build artifacts
+gifs/openGL_planning/
+
+# C++ build output
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.dll
+Debug/
+Release/
+x64/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
